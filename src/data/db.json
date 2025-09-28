@@ -1,0 +1,19 @@
+{
+  "todolist": [
+    {
+      "id": "1",
+      "task": "clean the room",
+      "complete": false
+    },
+    {
+      "id": "2",
+      "task": "finish the homework",
+      "complete": false
+    },
+    {
+      "id": "78c6ff09-005a-9c38-ac55-a5ffce44c851",
+      "task": "take a shower",
+      "complete": false
+    }
+  ]
+}
